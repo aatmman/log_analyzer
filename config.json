@@ -1,0 +1,10 @@
+{
+    "brute_force": {
+        "threshold": 10,
+        "window_seconds": 300
+    },
+    "not_found": {
+        "threshold": 10,
+        "window_seconds": 300
+    }
+}
